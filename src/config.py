@@ -57,7 +57,7 @@ COLLECTION = os.getenv("CHROMA_COLLECTION", "policy_docs")
 # EMBEDDINGS
 # ==========================================
 
-EMBED_MODEL = os.getenv("EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+EMBED_MODEL = os.getenv("EMBED_MODEL", "all-MiniLM-L6-v2 (ONNX)")
 
 
 # ==========================================
