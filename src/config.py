@@ -80,7 +80,20 @@ if CHUNK_OVERLAP < 0 or CHUNK_OVERLAP >= CHUNK_SIZE:
 
 TOP_K = int(os.getenv("TOP_K", "4"))
 
+# ==========================================
+# GENERATION (CLAUDE)
+# ==========================================
 
+ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
+
+MAX_OUTPUT_TOKENS = int(os.getenv("MAX_OUTPUT_TOKENS", "1024"))
+MIN_RETRIEVAL_SCORE = float(os.getenv("MIN_RETRIEVAL_SCORE", "0.25"))
+
+if not ANTHROPIC_API_KEY:
+    logger.warning(
+        "ANTHROPIC_API_KEY is not set; ingestion works, but answering questions will fail"
+    )
 # ==========================================
 # VALIDATION
 # ==========================================
