@@ -1,0 +1,26 @@
+rag-qa-eval/
+├── pyproject.toml
+├── .env / .env.example / README.md
+├── data/
+│   ├── raw/                 # the Fynbos docs
+│   └── eval/                # Phase 3: questions.jsonl
+├── chroma_db/               # auto-created, gitignored
+└── src/
+    ├── __init__.py
+    ├── config.py            # shared settings
+    ├── ingestion/
+    │   ├── __init__.py
+    │   ├── loaders.py
+    │   ├── chunking.py
+    │   └── ingest.py        # entry point
+    ├── vectorstore/
+    │   ├── __init__.py
+    │   ├── embeddings.py
+    │   └── store.py
+    ├── retrieval/
+    │   ├── __init__.py
+    │   └── retrieve.py
+    ├── generation/          # Phase 2
+    │   └── __init__.py
+    └── evaluation/          # Phase 3
+        └── __init__.py

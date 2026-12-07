@@ -1,0 +1,31 @@
+[project]
+name = "rag-qa-eval"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "roipaname", email = "roipaname@gmail.com" }
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "anthropic>=2.17.0",
+    "bcrypt<5",
+    "beautifulsoup4>=4.15.0",
+    "chromadb>=1.5.9",
+    "loguru>=0.8.0",
+    "numpy<2",
+    "pypdf>=7.3.0",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+]
+
+
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package=false
+required-environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]
