@@ -89,7 +89,7 @@ CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
 
 MAX_OUTPUT_TOKENS = int(os.getenv("MAX_OUTPUT_TOKENS", "1024"))
 MIN_RETRIEVAL_SCORE = float(os.getenv("MIN_RETRIEVAL_SCORE", "0.25"))
-
+JUDGE_MODEL = os.getenv("JUDGE_MODEL", CLAUDE_MODEL)
 if not ANTHROPIC_API_KEY:
     logger.warning(
         "ANTHROPIC_API_KEY is not set; ingestion works, but answering questions will fail"
